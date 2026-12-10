@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToteBot | Simulation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Tote<span>Bot</span> 🎀</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="simulation.html" class="active">Simulation</a>
+        <a href="controls.html">Controls</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="simulation-page">
+
+    <section class="page-heading">
+        <span class="small-title">INTERACTIVE 3D EXPERIENCE</span>
+        <h1>Meet Your <span>Robot</span></h1>
+        <p>Rotate the view and control Tote's body parts.</p>
+    </section>
+
+    <section class="simulation-layout">
+
+        <div class="robot-view">
+
+            <div id="robot-container"></div>
+
+            <div id="speech-bubble" class="speech-bubble">
+                Hi! I'm Tote 💗
+            </div>
+
+            <div class="view-label">
+                <span class="online-dot"></span>
+                Tote is ready!
+            </div>
+
+        </div>
+
+        <aside class="control-panel">
+
+            <div class="panel-heading">
+                <h2>🎀 Tote Controls</h2>
+                <span>16 Actions</span>
+            </div>
+
+            <div class="control-group">
+                <h3>Head</h3>
+                <div class="icon-controls">
+                    <button id="head-left" title="Turn Head Left">↶</button>
+                    <button id="head-right" title="Turn Head Right">↷</button>
+                    <button id="head-nod" title="Move Head">👀</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>Arms</h3>
+                <div class="icon-controls">
+                    <button id="left-arm" title="Raise Left Arm">🙋🏻‍♀️</button>
+                    <button id="right-arm" title="Raise Right Arm">🙋🏻‍♀️</button>
+                    <button id="arms-up" title="Raise Both Arms">🙌🏻</button>
+
+                    <button id="left-forward" title="Left Arm Forward">⬆️</button>
+                    <button id="right-forward" title="Right Arm Forward">⬆️</button>
+                    <button id="arms-down" title="Lower Both Arms">⬇️</button>
+
+                    <button id="left-back" title="Left Arm Back">↩️</button>
+                    <button id="right-back" title="Right Arm Back">↪️</button>
+                    <button id="wave" title="Say Hi to Tote">👋🏻</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>Movement</h3>
+                <div class="icon-controls">
+                    <button id="walk-step" title="Take One Step">🚶🏻‍♀️</button>
+                    <button id="left-leg" title="Move Left Leg">🦵🏻</button>
+                    <button id="right-leg" title="Move Right Leg">🦵🏻</button>
+                </div>
+            </div>
+
+            <button id="reset-all" class="reset-button" title="Reset Robot">
+                ⟳ Reset Tote
+            </button>
+
+        </aside>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    Made with (Robo Divas)  | ToteBot Project
+</footer>
+
+<script type="importmap">
+{
+    "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    }
+}
+</script>
+
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>
